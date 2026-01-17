@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/diabetes.csv
+models/*.pkl
